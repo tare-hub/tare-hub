@@ -34,7 +34,7 @@
 
 <!-- ═══════════════ ABOUT ME ═══════════════ -->
 
-<h2> 🔥 About Me</h2>
+<h2> 🔥 About </h2>
 
 Hey! I'm **Tare**, a passionate full-stack web developer who enjoys transforming creative ideas into practical digital experiences.
 
