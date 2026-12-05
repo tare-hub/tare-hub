@@ -50,14 +50,9 @@ if "errors" in result:
     raise RuntimeError(json.dumps(result["errors"]))
 
 weeks = result["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
-days = [day for week in weeks for day in week["contributionDays"]]
-
-cell = 13
-gap = 4
+cell, gap, left, top = 13, 4, 8, 8
 step = cell + gap
-left = 8
-top = 8
-width = left * 2 + max(1, len(weeks)) * step - gap
+width = left * 2 + len(weeks) * step - gap
 height = top * 2 + 7 * step - gap
 palette = ["#202124", "#4A101B", "#7A1428", "#B51F3B", "#F0445E"]
 
@@ -66,19 +61,18 @@ svg = [
     '<rect width="100%" height="100%" rx="8" fill="#0D0D0D"/>'
 ]
 
-for index, day in enumerate(days):
-    date = datetime.strptime(day["date"], "%Y-%m-%d").date()
-    week_index = (date - START).days // 7
-    weekday = date.weekday()
-    count = day["contributionCount"]
-    level = 0 if count == 0 else 1 if count < 3 else 2 if count < 6 else 3 if count < 10 else 4
-    x = left + week_index * step
-    y = top + weekday * step
-    title = f'{day["date"]}: {count} contributions'
-    svg.append(
-        f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="3" '
-        f'fill="{palette[level]}"><title>{escape(title)}</title></rect>'
-    )
+for week_index, week in enumerate(weeks):
+    for day in week["contributionDays"]:
+        date = datetime.strptime(day["date"], "%Y-%m-%d").date()
+        weekday = (date.weekday() + 1) % 7
+        count = day["contributionCount"]
+        level = 0 if count == 0 else 1 if count < 3 else 2 if count < 6 else 3 if count < 10 else 4
+        x = left + week_index * step
+        y = top + weekday * step
+        title = f'{day["date"]}: {count} contributions'
+        svg.append(
+            f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="3" fill="{palette[level]}"><title>{escape(title)}</title></rect>'
+        )
 
 svg.append("</svg>")
 os.makedirs("assets", exist_ok=True)
