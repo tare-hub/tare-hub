@@ -69,7 +69,7 @@ for week_index, week in enumerate(weeks):
         level = 0 if count == 0 else 1 if count < 3 else 2 if count < 6 else 3 if count < 10 else 4
         x = left + week_index * step
         y = top + weekday * step
-            title = f"{count} contribution{'s' if count != 1 else ''} on {day['date']}"
+        title = f"{count} contribution{'s' if count != 1 else ''} on {day['date']}"
         svg.append(
             f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="3" fill="{palette[level]}"><title>{escape(title)}</title></rect>'
         )
