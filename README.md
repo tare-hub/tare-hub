@@ -1,301 +1,177 @@
 
+
 <!--
-  GitHub Profile README
-  Username: tare-hub
-  Theme: Black + Crimson
-  Remember to add your banner to assets/github-banner.png
+  TARE-HUB | DARK RED GITHUB PROFILE
+  Repository: https://github.com/tare-hub/tare-hub
+  Theme: Black / Burgundy / Crimson
 -->
 
-<div align="center">
+<!-- ═══════════════ HEADER ═══════════════ -->
 
-  <!-- CUSTOM BANNER -->
-  <img src="assets/github-banner.png" width="100%" alt="Tariku Meseret - Full-Stack Developer Banner" />
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=FF3030&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Tare!;Full-Stack+Web+Developer;Code+%E2%80%A2+Build+%E2%80%A2+Improve" alt="Tare animated introduction" />
+</h1>
 
-  <br/>
+<p align="center">
+  <img src="https://img.shields.io/badge/FULL--STACK-DEVELOPER-8B0000?style=for-the-badge&labelColor=0D0D0D" alt="Full-stack developer" />
+  <img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-B22222?style=for-the-badge&labelColor=0D0D0D" alt="Always learning" />
+  <img src="https://img.shields.io/badge/LOCATION-ETHIOPIA-5C001F?style=for-the-badge&labelColor=0D0D0D" alt="Ethiopia" />
+</p>
 
-  <!-- ANIMATED INTRO -->
+<p align="center">
   <a href="https://github.com/tare-hub">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=3000&pause=1000&color=FF334F&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Tariku+Meseret+%F0%9F%91%8B;Full-Stack+Web+Developer;Building+Modern+Digital+Experiences;Turning+Ideas+Into+Reality+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://img.shields.io/badge/GitHub-tare--hub-0D0D0D?style=for-the-badge&logo=github&logoColor=FF3030" alt="GitHub profile" />
   </a>
+  <a href="https://github.com/tare-hub?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE-PROJECTS-8B0000?style=for-the-badge&logo=rocket&logoColor=white" alt="Explore projects" />
+  </a>
+</p>
 
-  <br/>
-
-  <p>
-    <strong>FULL-STACK WEB DEVELOPER</strong>
-    <br/>
-    <em>Code. Innovate. Build Better.</em>
-  </p>
-
-  <p>
-    <a href="https://github.com/tare-hub">
-      <img src="https://komarev.com/ghpvc/?username=tare-hub&label=PROFILE+VIEWS&color=crimson&style=for-the-badge" alt="Profile views"/>
-    </a>
-    <img src="https://img.shields.io/badge/Location-Ethiopia-CE1126?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
-    <img src="https://img.shields.io/badge/Focus-Full--Stack%20Development-111111?style=for-the-badge&logo=code&logoColor=white" alt="Focus"/>
-  </p>
-
-  <p>
-    <a href="mailto:meserettariku921@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Contact%20Me-DC143C?style=for-the-badge&logo=gmail&logoColor=white"/>
-    </a>
-    <a href="https://www.linkedin.com/in/tariku-meseret-b9165741b">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-    </a>
-  </p>
-
-</div>
+<p align="center">
+  <i>Turning ideas into useful digital experiences.</i>
+</p>
 
 ---
 
-## 👨‍💻 About Me
+<!-- ═══════════════ ABOUT ME ═══════════════ -->
 
-Hi! I'm **Tariku Meseret**, a passionate Full-Stack Web Developer from Ethiopia 🇪🇹.
+<h2> 🔥 About Me </h2>
 
-I enjoy transforming ideas into functional, scalable, and visually appealing software applications.
+Hey! I'm **Tare**, a passionate full-stack web developer who enjoys transforming creative ideas into practical digital experiences.
 
-My passion is building modern web applications, solving real-world problems, exploring new technologies, and continuously improving my software engineering skills.
+I love exploring modern technologies, developing interactive websites, solving problems, and continuously improving my programming skills.
 
-- 🔭 Currently working on **MediFind** and **NEXUS**.
-- 🌱 Continuously improving my skills in **Laravel, Vue.js, React, and JavaScript**.
-- 💡 Interested in software architecture, scalable applications, and modern web technologies.
-- 🚀 Love building practical projects that solve real problems.
-- 🤝 Interested in collaborating with developers and contributing to meaningful projects.
-- 🎯 Goal: Become an outstanding software engineer and build impactful digital products.
-- 📍 Based in Ethiopia.
-
----
-
-## 🛠️ Technology Stack
-
-### Frontend Development
-
-<div align="center">
-
-  <img src="https://skillicons.dev/icons?i=html,css,js,vue,react,tailwind,vite&theme=dark" alt="Frontend technologies"/>
-
-</div>
-
-### Backend Development
-
-<div align="center">
-
-  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,nodejs&theme=dark" alt="Backend technologies"/>
-
-</div>
-
-### Tools & Development Environment
-
-<div align="center">
-
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,windows&theme=dark" alt="Development tools"/>
-
-</div>
-
-### My Core Technologies
-
-| Technology | Area | Proficiency Focus |
-|:---|:---|:---|
-| HTML5 & CSS3 | Frontend | Responsive interfaces |
-| JavaScript | Programming | Interactive applications |
-| Vue.js | Frontend | Component-based development |
-| React | Frontend | Modern UI development |
-| PHP | Backend | Server-side programming |
-| Laravel | Backend | REST APIs and application architecture |
-| MySQL | Database | Database design and queries |
-| Git & GitHub | Tools | Version control and collaboration |
+- 💻 **Focus:** Full-stack web development
+- 🎨 **Frontend:** Building modern, responsive user interfaces
+- ⚙️ **Backend:** Developing server-side applications
+- 🧠 **Mindset:** Learn consistently, build thoughtfully, improve every day
+- 🚀 **Goal:** Build useful products that solve real-world problems
+- 🤝 **Open to:** Collaboration, open-source contributions, and exciting projects
 
 ---
 
-## 🚀 Featured Projects
+<!-- ═══════════════ TECHNOLOGIES ═══════════════ -->
 
-A selection of projects I'm building and exploring.
+<h2> 🛠️ Technologies &amp; Tools</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,vue,php,laravel,mysql,git,github,vscode&theme=dark&perline=5" alt="HTML CSS JavaScript Vue PHP Laravel MySQL Git GitHub VS Code" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/FRONTEND-8B0000?style=for-the-badge&labelColor=0D0D0D" alt="Frontend" />
+  <img src="https://img.shields.io/badge/BACKEND-B22222?style=for-the-badge&labelColor=0D0D0D" alt="Backend" />
+  <img src="https://img.shields.io/badge/DATABASE-5C001F?style=for-the-badge&labelColor=0D0D0D" alt="Database" />
+  <img src="https://img.shields.io/badge/TOOLS-8B0000?style=for-the-badge&labelColor=0D0D0D" alt="Tools" />
+</p>
+
+---
+
+<!-- ═══════════════ GITHUB STATS ═══════════════ -->
+
+<h2> 📊 GitHub Statistics</h2>
 
 <table>
-<tr>
-<td width="50%" valign="top">
+  <tr>
+    <td width="50%">
+      <img src="https://github-readme-stats.vercel.app/api?username=tare-hub&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FF3030&text_color=E6E6E6&icon_color=B22222&ring_color=8B0000" width="100%" alt="GitHub statistics" />
+    </td>
+    <td width="50%">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tare-hub&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=FF3030&text_color=E6E6E6&langs_count=6" width="100%" alt="Most used programming languages" />
+    </td>
+  </tr>
+</table>
 
-### 💊 MediFind
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=tare-hub&hide_border=true&background=0D0D0D&ring=8B0000&fire=FF3030&currStreakLabel=FF3030&sideLabels=E6E6E6&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=999999" width="80%" alt="GitHub contribution streak" />
+</p>
 
-A professional pharmacy marketplace platform connecting customers with pharmacies.
+---
 
-**Highlights:**
-- Pharmacy marketplace
-- Medicine discovery
-- Customer and pharmacy dashboards
-- Authentication and role management
-- Inventory and medicine management
+<!-- ═══════════════ CONTRIBUTION ACTIVITY ═══════════════ -->
 
-**Stack:** Laravel · Vue 3 · MariaDB
+<h2> 📈 Contribution Activity</h2>
 
-<a href="https://github.com/merawi-hub/MediFind">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-DC143C?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tare-hub&bg_color=0D0D0D&color=FF5555&line=B22222&point=FF3030&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+</p>
 
-</td>
-<td width="50%" valign="top">
+---
 
-### ⚡ NEXUS
+<!-- ═══════════════ FEATURED PROJECTS ═══════════════ -->
 
-An ambitious software engineering project focused on building a sophisticated, professional application.
+<h2> 🚀 Featured Projects</h2>
 
-**Highlights:**
-- Scalable architecture
-- Modern application design
-- Backend-first development
-- Dark and light themes
-- Practical software engineering
-
-**Stack:** Laravel · Vue 3 · MariaDB
-
-<a href="https://github.com/tare-hub">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-DC143C?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🇪🇹 Ethiopia
-
-An interactive digital experience exploring Ethiopian history, culture, heritage, and historical landmarks.
-
-**Highlights:**
-- Ethiopian historical timeline
-- Interactive historical content
-- Regions and historical maps
-- Cultural heritage
-- Educational experience
-
-**Stack:** JavaScript · Vue 3 · Interactive Maps
-
-<a href="https://github.com/tare-hub">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-DC143C?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 💡 More Projects
-
-I'm continuously experimenting with new ideas and developing applications to strengthen my engineering skills.
-
-Explore my repositories to discover more:
-
-<a href="https://github.com/tare-hub?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-DC143C?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🔐 Login Page</h3>
+      <p>A login and registration interface with form validation and interactive design.</p>
+      <p>
+        <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+        <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      </p>
+      <a href="https://github.com/tare-hub/login-page">View Repository →</a>
+    </td>
+    <td width="50%">
+      <h3>💻 More Projects</h3>
+      <p>Explore my repositories to discover my latest experiments, web applications, and development projects.</p>
+      <a href="https://github.com/tare-hub?tab=repositories">Explore Repositories →</a>
+    </td>
+  </tr>
 </table>
 
 ---
 
-## 📊 GitHub Statistics
+<!-- ═══════════════ DEVELOPER MINDSET ═══════════════ -->
 
-<div align="center">
+<h2> 🧠 My Developer Mindset</h2>
 
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=tare-hub&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF334F&icon_color=FF334F&text_color=FFFFFF&rank_icon=github" alt="GitHub Statistics"/>
+<p align="center">
+  <i>"Great software begins with curiosity, grows through practice, and becomes valuable when it solves real problems."</i>
+</p>
 
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tare-hub&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF334F&text_color=FFFFFF&langs_count=8" alt="Top Languages"/>
-
-</div>
-
-<div align="center">
-
-  <img width="95%" src="https://streak-stats.demolab.com?user=tare-hub&theme=dark&hide_border=true&background=0D1117&ring=FF334F&fire=FF334F&currStreakLabel=FF334F" alt="GitHub Streak"/>
-
-</div>
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-  <img width="95%" src="https://github-profile-trophy.vercel.app/?username=tare-hub&theme=radical&no-frame=true&no-bg=true&margin-w=8&column=6" alt="GitHub Trophies"/>
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tare-hub&bg_color=0D1117&color=FFFFFF&line=FF334F&point=FFFFFF&area=true&hide_border=true" alt="Contribution Activity Graph"/>
-
-</div>
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <h3>📚 LEARN</h3>
+      <p>Explore new ideas and technologies.</p>
+    </td>
+    <td align="center" width="33%">
+      <h3>⚡ BUILD</h3>
+      <p>Turn ideas into working projects.</p>
+    </td>
+    <td align="center" width="33%">
+      <h3>🔥 IMPROVE</h3>
+      <p>Learn from experience and keep growing.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🎯 My Developer Mindset
+<!-- ═══════════════ CONNECT ═══════════════ -->
 
-```javascript
-const tariku = {
-    name: "Tariku Meseret",
-    username: "tare-hub",
-    role: "Full-Stack Web Developer",
-    location: "Ethiopia 🇪🇹",
+<h2> 🤝 Let's Connect</h2>
 
-    technologies: {
-        frontend: ["HTML", "CSS", "JavaScript", "Vue.js", "React"],
-        backend: ["PHP", "Laravel"],
-        database: ["MySQL", "MariaDB"],
-        tools: ["Git", "GitHub", "VS Code"]
-    },
-
-    interests: [
-        "Software Engineering",
-        "Web Development",
-        "System Architecture",
-        "Problem Solving",
-        "Open Source"
-    ],
-
-    mindset: "Learn. Build. Improve. Repeat.",
-
-    currentlyBuilding: ["MediFind", "NEXUS", "Ethiopia"]
-};
-
-console.log("Let's build something amazing! 🚀");
-```
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with developers, sharing ideas, collaborating on projects, and exploring new opportunities.
-
-<div align="center">
-
-  <a href="mailto:meserettariku921@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-DC143C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-
-  <a href="https://www.linkedin.com/in/tariku-meseret-b9165741b">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-
+<p align="center">
   <a href="https://github.com/tare-hub">
-    <img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=FF3030" alt="GitHub" />
   </a>
+</p>
 
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=tare-hub&style=for-the-badge&color=8B0000&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
 
----
+<p align="center">
+  <b>❤️ Thanks for visiting my profile!</b>
+  <br />
+  <i>Code. Build. Improve. Repeat.</i>
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="https://img.shields.io/badge/MADE%20WITH-PASSION-8B0000?style=for-the-badge&labelColor=0D0D0D" alt="Made with passion" />
+</p>
 
-  ### 💻 "Dream Big. Code Bigger."
-
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=FF334F&center=true&vCenter=true&width=550&lines=Keep+Learning.;Keep+Building.;Keep+Innovating.;The+Best+Is+Yet+To+Come." alt="Footer typing animation"/>
-
-  <br/>
-
-  **Thanks for visiting my profile! ❤️**
-
-  <sub>Designed with passion by Tariku Meseret · © 2026</sub>
-
-</div>
