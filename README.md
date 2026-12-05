@@ -93,7 +93,7 @@ I love exploring modern technologies, developing interactive websites, solving p
 <h2> 📈 Contribution Activity</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=tare-hub&bg_color=0D0D0D&color=FF5555&line=B22222&point=FF3030&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+  <img src="./assets/contribution-graph.svg" width="100%" alt="GitHub contribution calendar" />
 </p>
 
 ---
