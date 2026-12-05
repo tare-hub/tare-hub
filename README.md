@@ -90,7 +90,7 @@ I love exploring modern technologies, developing interactive websites, solving p
 
 <!-- ═══════════════ CONTRIBUTION ACTIVITY ═══════════════ -->
 
-<h2> 📈 Contribution Activity</h2>
+<h2> 📈 Contribution Activity Graph</h2>
 
 <p align="center">
   <img src="./assets/contribution-graph.svg" width="100%" alt="GitHub contribution calendar" />
