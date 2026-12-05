@@ -74,10 +74,10 @@ I love exploring modern technologies, developing interactive websites, solving p
 <table>
   <tr>
     <td width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=tare-hub&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FF3030&text_color=E6E6E6&icon_color=B22222&ring_color=8B0000" width="100%" alt="GitHub statistics" />
+      <img src="./profile-stats.svg" width="100%" alt="GitHub statistics" />
     </td>
     <td width="50%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tare-hub&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=FF3030&text_color=E6E6E6&langs_count=6" width="100%" alt="Most used programming languages" />
+      <img src="./profile-top-langs.svg" width="100%" alt="Most used programming languages" />
     </td>
   </tr>
 </table>
