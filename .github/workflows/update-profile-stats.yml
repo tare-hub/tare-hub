@@ -1,0 +1,40 @@
+name: Update GitHub Profile Statistics
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v6
+
+      - name: Generate GitHub statistics
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=tare-hub&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FF3030&text_color=E6E6E6&icon_color=B22222&ring_color=8B0000
+          path: profile-stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate most-used languages
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=tare-hub&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=FF3030&text_color=E6E6E6&langs_count=6
+          path: profile-top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit updated cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-stats.svg profile-top-langs.svg
+          git commit -m "Update GitHub profile statistics" || exit 0
+          git push
