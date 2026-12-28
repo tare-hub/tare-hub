@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-labelledby="title desc">
+  <title id="title">Animated 3D-style developer coding</title>
+  <desc id="desc">A developer in a dark hoodie works at a laptop in a black and crimson neon workspace. Code panels glow and a cursor blinks.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#09090f"/><stop offset="1" stop-color="#1b0711"/></linearGradient>
+    <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#292633"/><stop offset="1" stop-color="#09090d"/></linearGradient>
+    <linearGradient id="hood" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#343442"/><stop offset=".55" stop-color="#15151f"/><stop offset="1" stop-color="#08080e"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171d2b"/><stop offset="1" stop-color="#080b13"/></linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff526d"/><stop offset="1" stop-color="#a30032"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#e11d48" stop-opacity=".34"/><stop offset="1" stop-color="#e11d48" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+    <filter id="neon" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="960" height="440" rx="22" fill="url(#bg)"/>
+  <ellipse cx="480" cy="390" rx="400" ry="60" fill="url(#glow)"/>
+  <path d="M28 320H932" stroke="#8f1239" stroke-opacity=".5" stroke-width="2"/>
+  <g opacity=".12" stroke="#f43f5e"><path d="M50 60H910M50 90H910M50 120H910"/><path d="M100 25V300M860 25V300"/></g>
+  <!-- floating code holograms -->
+  <g transform="translate(80 90)">
+    <rect width="220" height="142" rx="12" fill="#101521" stroke="#b91c48" stroke-width="2"/>
+    <rect x="0" y="0" width="220" height="25" rx="12" fill="#24101c"/>
+    <circle cx="16" cy="13" r="4" fill="#fb7185"/><circle cx="31" cy="13" r="4" fill="#fda4af"/><circle cx="46" cy="13" r="4" fill="#7f1d1d"/>
+    <g stroke-linecap="round" stroke-width="4">
+      <path d="M18 48H90" stroke="#fb7185"/><path d="M32 68H176" stroke="#94a3b8"/><path d="M32 88H140" stroke="#e879f9"/><path d="M18 108H110" stroke="#fb7185"/><path d="M32 128H160" stroke="#64748b"/>
+    </g>
+    <rect x="118" y="104" width="3" height="18" fill="#fff" filter="url(#neon)"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+  </g>
+  <g transform="translate(690 72)" filter="url(#neon)">
+    <path d="M34 0L0 28L34 56M86 0L120 28L86 56M70 -8L50 64" fill="none" stroke="#fb315d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g opacity=".8" fill="#fb7185" font-family="monospace" font-size="15">
+    <text x="730" y="180">&lt;developer /&gt;</text>
+    <text x="750" y="205" fill="#94a3b8">build();</text>
+    <text x="720" y="230" fill="#e879f9">while (learning)</text>
+  </g>
+  <!-- desk and monitor stand -->
+  <path d="M80 330L880 330L930 385L30 385Z" fill="url(#desk)" stroke="#4b172a" stroke-width="2"/>
+  <path d="M80 330L880 330" stroke="#fb315d" stroke-width="3" filter="url(#neon)"/>
+  <path d="M410 292H550L575 330H385Z" fill="#171722" stroke="#45404c"/>
+  <!-- developer body -->
+  <g>
+    <path d="M335 320C340 250 360 205 410 185C450 168 520 175 556 205C590 236 602 285 610 330Z" fill="url(#hood)" stroke="#4b2637" stroke-width="3"/>
+    <path d="M380 214C394 181 423 165 461 165C500 165 530 184 546 216C512 236 421 240 380 214Z" fill="#08080f" stroke="#8b1c3d" stroke-width="3"/>
+    <path d="M416 165C407 134 424 101 461 95C499 90 529 117 525 151L512 191L426 190Z" fill="#8c513e"/>
+    <path d="M416 143C397 112 419 76 460 72C504 68 534 103 525 140L515 127C497 112 475 111 451 122C440 130 429 139 416 143Z" fill="#11111a"/>
+    <g fill="#14141c"><circle cx="430" cy="91" r="19"/><circle cx="452" cy="78" r="20"/><circle cx="476" cy="76" r="19"/><circle cx="499" cy="91" r="20"/><circle cx="516" cy="110" r="16"/></g>
+    <path d="M432 150Q447 141 460 150M480 150Q495 141 507 150" fill="none" stroke="#25131a" stroke-width="4" stroke-linecap="round"/>
+    <path d="M448 171Q468 182 489 168" fill="none" stroke="#512b2a" stroke-width="3" stroke-linecap="round"/>
+    <!-- glasses -->
+    <g fill="none" stroke="#111827" stroke-width="5"><rect x="421" y="135" width="39" height="25" rx="8"/><rect x="474" y="135" width="39" height="25" rx="8"/><path d="M460 146H474"/></g>
+    <path d="M430 146H452M483 146H503" stroke="#cbd5e1" stroke-width="2" opacity=".7"/>
+    <!-- typing arm -->
+    <path d="M390 255Q365 278 345 302L405 320Q436 294 455 280" fill="none" stroke="#20202c" stroke-width="25" stroke-linecap="round"/>
+    <path d="M390 255Q365 278 345 302" fill="none" stroke="#fb315d" stroke-width="3" opacity=".8"/>
+    <path d="M540 252Q575 268 596 295L555 318Q525 294 507 279" fill="none" stroke="#20202c" stroke-width="24" stroke-linecap="round"/>
+    <path d="M540 252Q575 268 596 295" fill="none" stroke="#fb315d" stroke-width="3" opacity=".8"/>
+  </g>
+  <!-- laptop -->
+  <g>
+    <path d="M260 270L650 270L705 354L215 354Z" fill="#0a0b12" stroke="#596071" stroke-width="3"/>
+    <path d="M276 279H638L677 341H246Z" fill="url(#screen)" stroke="#9f1239" stroke-width="2"/>
+    <path d="M215 354H705L735 370H185Z" fill="#252532" stroke="#666477" stroke-width="2"/>
+    <path d="M420 358H500L510 365H410Z" fill="#11111a" stroke="#4b5563"/>
+    <g stroke-width="3" stroke-linecap="round">
+      <path d="M300 300H390" stroke="#fb7185"/><path d="M320 313H470" stroke="#94a3b8"/><path d="M300 326H420" stroke="#c084fc"/><path d="M480 300H600" stroke="#64748b"/>
+    </g>
+    <rect x="604" y="300" width="3" height="20" fill="#fb315d" filter="url(#neon)"><animate attributeName="opacity" values="1;0;1" dur=".8s" repeatCount="indefinite"/></rect>
+  </g>
+  <!-- floating badges -->
+  <g font-family="monospace" font-weight="bold" font-size="16">
+    <g transform="translate(70 265)"><rect width="120" height="40" rx="9" fill="#11121a" stroke="#b91c48"/><text x="60" y="26" text-anchor="middle" fill="#fda4af">PHP · LARAVEL</text></g>
+    <g transform="translate(770 275)"><rect width="120" height="40" rx="9" fill="#11121a" stroke="#b91c48"/><text x="60" y="26" text-anchor="middle" fill="#fda4af">VUE · MYSQL</text></g>
+  </g>
+  <g fill="none" stroke="#fb315d" stroke-width="2" opacity=".8"><path d="M170 250Q210 210 270 220"><animate attributeName="stroke-dasharray" values="0 200;200 0" dur="3s" repeatCount="indefinite"/></path><path d="M700 250Q750 220 790 240"><animate attributeName="stroke-dasharray" values="0 200;200 0" dur="3.5s" repeatCount="indefinite"/></path></g>
+  <text x="480" y="414" text-anchor="middle" fill="#fda4af" font-family="monospace" font-size="17" letter-spacing="4">CODE · BUILD · INNOVATE</text>
+</svg>
