@@ -13,6 +13,8 @@
     <sub>Turning ideas into reliable, useful digital products.</sub>
   </p>
 
+  <img src="https://raw.githubusercontent.com/tare-hub/tare-hub/main/assets/coder-animation.svg" width="88%" alt="Animated developer coding in a black and crimson workspace" />
+
   <p>
     <img src="https://img.shields.io/badge/FOCUS-FULL--STACK%20DEVELOPMENT-DC143C?style=for-the-badge&labelColor=09090B" alt="Full-stack development" />
     <img src="https://img.shields.io/badge/MINDSET-ALWAYS%20BUILDING-8B0000?style=for-the-badge&labelColor=09090B" alt="Always building" />
