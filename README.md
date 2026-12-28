@@ -13,7 +13,7 @@
     <sub>Turning ideas into reliable, useful digital products.</sub>
   </p>
 
-  <img src="https://raw.githubusercontent.com/tare-hub/tare-hub/main/assets/coder-animation.svg" width="88%" alt="Animated developer coding in a black and crimson workspace" />
+  <img src="https://raw.githubusercontent.com/tare-hub/tare-hub/main/assets/Neon%20Coder_%20From%20Idea%20to%20Innovation.gif" width="88%" alt="Neon coder — developer, builder, innovator" />
 
   <p>
     <img src="https://img.shields.io/badge/FOCUS-FULL--STACK%20DEVELOPMENT-DC143C?style=for-the-badge&labelColor=09090B" alt="Full-stack development" />
