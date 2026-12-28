@@ -60,7 +60,10 @@ I enjoy working across the stack — from crafting clean, responsive interfaces 
 
   **BACKEND & API DEVELOPMENT**
 
-  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs&theme=dark" alt="PHP, Laravel and Node.js" />
+  <p>
+    <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+    <img src="https://skillicons.dev/icons?i=laravel,nodejs&theme=dark" alt="Laravel and Node.js" />
+  </p>
 
   <p>
     <img src="https://img.shields.io/badge/REST%20API-DC143C?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API development" />
