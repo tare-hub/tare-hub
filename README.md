@@ -178,6 +178,9 @@ I enjoy working across the stack — from crafting clean, responsive interfaces 
   <a href="mailto:meserettariku921@gmail.com">
     <img src="https://img.shields.io/badge/Email-DC143C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+  <a href="https://tare-folio.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-8B0000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
 
   <br /><br />
 
