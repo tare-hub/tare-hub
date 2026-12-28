@@ -1,168 +1,176 @@
-
-
 <!--
-  TARE-HUB | DARK RED GITHUB PROFILE
-  Repository: https://github.com/tare-hub/tare-hub
-  Theme: Black / Burgundy / Crimson
+  TARE-HUB | PREMIUM BLACK & CRIMSON PROFILE
+  Tagline: Code. Innovate. Build Better.
 -->
 
-<!-- ═══════════════ HEADER ═══════════════ -->
+<div align="center">
 
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=FF3030&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Tare!;Full-Stack+Web+Developer;Code+%E2%80%A2+Build+%E2%80%A2+Improve" alt="Tare animated introduction" />
-</h1>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&pause=1000&color=DC143C&center=true&vCenter=true&width=800&lines=Hey%2C+I'm+Tare.;Full-Stack+Web+Developer;Building+Complex+Systems;Code.+Innovate.+Build+Better." alt="Hey, I'm Tare — Full-Stack Web Developer" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/FULL--STACK-DEVELOPER-8B0000?style=for-the-badge&labelColor=0D0D0D" alt="Full-stack developer" />
-  <img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-B22222?style=for-the-badge&labelColor=0D0D0D" alt="Always learning" />
-  <img src="https://img.shields.io/badge/LOCATION-ETHIOPIA-5C001F?style=for-the-badge&labelColor=0D0D0D" alt="Ethiopia" />
-</p>
+  <p>
+    <strong>FULL-STACK WEB DEVELOPER</strong>
+    <br />
+    <sub>Turning ideas into reliable, useful digital products.</sub>
+  </p>
 
-<p align="center">
-  <a href="https://github.com/tare-hub">
-    <img src="https://img.shields.io/badge/GitHub-tare--hub-0D0D0D?style=for-the-badge&logo=github&logoColor=FF3030" alt="GitHub profile" />
-  </a>
-  <a href="https://github.com/tare-hub?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE-PROJECTS-8B0000?style=for-the-badge&logo=rocket&logoColor=white" alt="Explore projects" />
-  </a>
-</p>
+  <p>
+    <img src="https://img.shields.io/badge/FOCUS-FULL--STACK%20DEVELOPMENT-DC143C?style=for-the-badge&labelColor=09090B" alt="Full-stack development" />
+    <img src="https://img.shields.io/badge/MINDSET-ALWAYS%20BUILDING-8B0000?style=for-the-badge&labelColor=09090B" alt="Always building" />
+    <img src="https://img.shields.io/badge/BASED%20IN-ETHIOPIA-5C001F?style=for-the-badge&labelColor=09090B" alt="Based in Ethiopia" />
+  </p>
 
-<p align="center">
-  <i>Turning ideas into useful digital experiences.</i>
-</p>
+  <p>
+    <a href="https://github.com/tare-hub?tab=repositories">
+      <img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK- repositories-DC143C?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" />
+    </a>
+    <a href="mailto:meserettariku921@gmail.com">
+      <img src="https://img.shields.io/badge/CONTACT-EMAIL-8B0000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" />
+    </a>
+  </p>
 
----
+  <p><i>Code. Innovate. Build Better.</i></p>
 
-<!-- ═══════════════ ABOUT ME ═══════════════ -->
-
-<h2> 🔥 About Me </h2>
-
-Hey! I'm **Tare**, a passionate full-stack web developer who enjoys transforming creative ideas into practical digital experiences.
-
-I love exploring modern technologies, developing interactive websites, solving problems, and continuously improving my programming skills.
-
-- 💻 **Focus:** Full-stack web development
-- 🎨 **Frontend:** Building modern, responsive user interfaces
-- ⚙️ **Backend:** Developing server-side applications
-- 🧠 **Mindset:** Learn consistently, build thoughtfully, improve every day
-- 🚀 **Goal:** Build useful products that solve real-world problems
-- 🤝 **Open to:** Collaboration, open-source contributions, and exciting projects
+</div>
 
 ---
 
-<!-- ═══════════════ TECHNOLOGIES ═══════════════ -->
+## <img src="https://img.shields.io/badge/01-ABOUT%20ME-DC143C?style=flat-square&labelColor=09090B" alt="01 About me" />
 
-<h2> 🛠️ Technologies &amp; Tools</h2>
+I'm **Tare**, a Full-Stack Web Developer focused on designing and building practical web applications and complex systems.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,vue,php,laravel,mysql,git,github,vscode&theme=dark&perline=5" alt="HTML CSS JavaScript Vue PHP Laravel MySQL Git GitHub VS Code" />
-</p>
+I enjoy working across the stack — from crafting clean, responsive interfaces to developing backend logic, REST APIs, and database-driven features. I care about writing maintainable code, solving real problems, and continuously improving through building.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/FRONTEND-8B0000?style=for-the-badge&labelColor=0D0D0D" alt="Frontend" />
-  <img src="https://img.shields.io/badge/BACKEND-B22222?style=for-the-badge&labelColor=0D0D0D" alt="Backend" />
-  <img src="https://img.shields.io/badge/DATABASE-5C001F?style=for-the-badge&labelColor=0D0D0D" alt="Database" />
-  <img src="https://img.shields.io/badge/TOOLS-8B0000?style=for-the-badge&labelColor=0D0D0D" alt="Tools" />
-</p>
+- **Current focus:** Full-stack web application development
+- **Frontend:** Vue 3, React, JavaScript, HTML5, CSS3
+- **Backend:** PHP, Laravel, REST APIs
+- **Database:** MySQL, MariaDB
+- **Workflow:** Git, GitHub, VS Code
+- **Based in:** Ethiopia
+- **Open to:** Software development opportunities and meaningful collaboration
 
 ---
 
-<!-- ═══════════════ GITHUB STATS ═══════════════ -->
+## <img src="https://img.shields.io/badge/02-TECH%20STACK-DC143C?style=flat-square&labelColor=09090B" alt="02 Tech stack" />
 
-<h2> 📊 GitHub Statistics</h2>
+<div align="center">
+
+  **FRONTEND**
+
+  <img src="https://skillicons.dev/icons?i=html,css,js,vue,react&theme=dark" alt="HTML, CSS, JavaScript, Vue and React" />
+
+  **BACKEND & DATABASE**
+
+  <img src="https://skillicons.dev/icons?i=php,laravel,mysql&theme=dark" alt="PHP, Laravel and MySQL" />
+
+  **TOOLS**
+
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub and VS Code" />
+
+</div>
+
+---
+
+## <img src="https://img.shields.io/badge/03-FEATURED%20PROJECTS-DC143C?style=flat-square&labelColor=09090B" alt="03 Featured projects" />
 
 <table>
   <tr>
-    <td width="50%">
-      <img src="./profile-stats.svg" width="100%" alt="GitHub statistics" />
-    </td>
-    <td width="50%">
-      <img src="./profile-top-langs.svg" width="100%" alt="Most used programming languages" />
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=tare-hub&hide_border=true&background=0D0D0D&ring=8B0000&fire=FF3030&currStreakLabel=FF3030&sideLabels=E6E6E6&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=999999" width="80%" alt="GitHub contribution streak" />
-</p>
-
----
-
-
-<!-- ═══════════════ FEATURED PROJECTS ═══════════════ -->
-
-<h2> 🚀 Featured Projects</h2>
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3>🔐 Login Page</h3>
-      <p>A login and registration interface with form validation and interactive design.</p>
+    <td width="50%" valign="top">
+      <h3>⚡ NEXUS</h3>
+      <p><strong>Inventory & Procurement Management System</strong></p>
+      <p>A multi-tenant business management platform focused on inventory operations and procurement workflows, built with a Laravel API and Vue frontend.</p>
       <p>
-        <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
-        <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+        <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
       </p>
-      <a href="https://github.com/tare-hub/login-page">View Repository →</a>
+      <a href="https://github.com/tare-hub/NEXUS"><strong>VIEW PROJECT →</strong></a>
     </td>
-    <td width="50%">
-      <h3>💻 More Projects</h3>
-      <p>Explore my repositories to discover my latest experiments, web applications, and development projects.</p>
-      <a href="https://github.com/tare-hub?tab=repositories">Explore Repositories →</a>
+    <td width="50%" valign="top">
+      <h3>💊 MediFind</h3>
+      <p><strong>Pharmacy Marketplace</strong></p>
+      <p>A healthcare marketplace concept designed to connect customers with pharmacies through a web-based platform.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+        <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js" />
+        <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB" />
+      </p>
+      <a href="https://github.com/merawi-hub/MediFind"><strong>VIEW PROJECT →</strong></a>
     </td>
   </tr>
 </table>
 
+<p align="center">
+  <a href="https://github.com/tare-hub?tab=repositories">
+    <img src="https://img.shields.io/badge/DISCOVER%20MORE%20PROJECTS-DC143C?style=for-the-badge&logo=github&logoColor=white" alt="Discover more projects" />
+  </a>
+</p>
+
 ---
 
-<!-- ═══════════════ DEVELOPER MINDSET ═══════════════ -->
+## <img src="https://img.shields.io/badge/04-GITHUB%20STATISTICS-DC143C?style=flat-square&labelColor=09090B" alt="04 GitHub statistics" />
 
-<h2> 🧠 My Developer Mindset</h2>
+<div align="center">
+
+  <img src="./profile-stats.svg" width="49%" alt="GitHub profile statistics" />
+  <img src="./profile-top-langs.svg" width="49%" alt="Most used programming languages" />
+
+  <br />
+
+  <img src="https://streak-stats.demolab.com?user=tare-hub&hide_border=true&background=09090B&ring=8B0000&fire=DC143C&currStreakLabel=DC143C&sideLabels=E4E4E7&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A1A1AA" width="80%" alt="GitHub contribution streak" />
+
+</div>
 
 <p align="center">
-  <i>"Great software begins with curiosity, grows through practice, and becomes valuable when it solves real problems."</i>
+  <a href="https://github.com/tare-hub">
+    View my GitHub profile and interactive contribution calendar
+  </a>
 </p>
+
+---
+
+## <img src="https://img.shields.io/badge/05-HOW%20I%20BUILD-DC143C?style=flat-square&labelColor=09090B" alt="05 How I build" />
 
 <table>
   <tr>
     <td align="center" width="33%">
-      <h3>📚 LEARN</h3>
-      <p>Explore new ideas and technologies.</p>
+      <h3>01 · LEARN</h3>
+      <p>Understand the problem, explore the tools, and keep learning.</p>
     </td>
     <td align="center" width="33%">
-      <h3>⚡ BUILD</h3>
-      <p>Turn ideas into working projects.</p>
+      <h3>02 · BUILD</h3>
+      <p>Turn ideas into functional, maintainable applications.</p>
     </td>
     <td align="center" width="33%">
-      <h3>🔥 IMPROVE</h3>
-      <p>Learn from experience and keep growing.</p>
+      <h3>03 · IMPROVE</h3>
+      <p>Test, refine, and make every iteration better.</p>
     </td>
   </tr>
 </table>
 
 ---
 
-<!-- ═══════════════ CONNECT ═══════════════ -->
+## <img src="https://img.shields.io/badge/06-LET'S%20CONNECT-DC143C?style=flat-square&labelColor=09090B" alt="06 Let's connect" />
 
-<h2> 🤝 Let's Connect</h2>
+<div align="center">
 
-<p align="center">
   <a href="https://github.com/tare-hub">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=FF3030" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-</p>
+  <a href="https://www.linkedin.com/in/tariku-meseret-b9165741/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:meserettariku921@gmail.com">
+    <img src="https://img.shields.io/badge/Email-DC143C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 
-<p align="center">
+  <br /><br />
+
   <img src="https://komarev.com/ghpvc/?username=tare-hub&style=for-the-badge&color=8B0000&label=PROFILE+VIEWS" alt="Profile views" />
-</p>
 
-<p align="center">
-  <b>❤️ Thanks for visiting my profile!</b>
+  <br /><br />
+
+  <strong>Thanks for stopping by.</strong>
   <br />
-  <i>Code. Build. Improve. Repeat.</i>
-</p>
+  <sub><i>Building with purpose. Improving with every commit.</i></sub>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/MADE%20WITH-PASSION-8B0000?style=for-the-badge&labelColor=0D0D0D" alt="Made with passion" />
-</p>
-
+</div>
