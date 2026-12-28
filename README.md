@@ -58,13 +58,26 @@ I enjoy working across the stack — from crafting clean, responsive interfaces 
 
   <img src="https://skillicons.dev/icons?i=html,css,js,vue,react&theme=dark" alt="HTML, CSS, JavaScript, Vue and React" />
 
-  **BACKEND & DATABASE**
+  **BACKEND & API DEVELOPMENT**
 
-  <img src="https://skillicons.dev/icons?i=php,laravel,mysql&theme=dark" alt="PHP, Laravel and MySQL" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs&theme=dark" alt="PHP, Laravel and Node.js" />
 
-  **TOOLS**
+  <p>
+    <img src="https://img.shields.io/badge/REST%20API-DC143C?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API development" />
+    <img src="https://img.shields.io/badge/Laravel%20Sanctum-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel Sanctum" />
+  </p>
 
-  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub and VS Code" />
+  **DATABASES**
+
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" />
+
+  **DEVELOPMENT TOOLS & PACKAGE MANAGEMENT**
+
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,nodejs,npm&theme=dark" alt="Git, GitHub, VS Code, Node.js and npm" />
+  <p>
+    <img src="https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white" alt="Composer" />
+  </p>
 
 </div>
 
