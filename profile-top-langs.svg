@@ -136,21 +136,21 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="54.41"
+          x="0"
           y="0"
           width="76.86"
           height="8"
-          fill="#4F5D95"
+          fill="#f7523f"
         />
       
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="0"
+          x="76.86"
           y="0"
           width="54.41"
           height="8"
-          fill="#f7523f"
+          fill="#4F5D95"
         />
       
         <rect
@@ -197,16 +197,16 @@
     <g transform="translate(0, 25)">
       <g transform="translate(0, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#4F5D95" />
+      <circle cx="5" cy="6" r="5" fill="#f7523f" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        PHP 30.74%
+        Blade 30.74%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#41b883" />
+      <circle cx="5" cy="6" r="5" fill="#4F5D95" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Vue 10.62%
+        PHP 21.76%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
@@ -225,9 +225,9 @@
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#f7523f" />
+      <circle cx="5" cy="6" r="5" fill="#41b883" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Blade 21.76%
+        Vue 10.62%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
