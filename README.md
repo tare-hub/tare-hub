@@ -190,7 +190,7 @@ I enjoy working across the stack — from crafting clean, responsive interfaces 
 
   <br /><br />
 
-  <strong>Thanks for stopping by.</strong>
+ 
   <br />
   <sub><i>Building with purpose. Improving with every commit.</i></sub>
 
